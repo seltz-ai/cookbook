@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seltz",
+  "description": "Seltz's agent skills: build with the Seltz API, compare Seltz with another search provider, and switch to Seltz.",
+  "owner": {
+    "name": "Seltz",
+    "url": "https://seltz.ai"
+  },
+  "plugins": [
+    {
+      "name": "seltz-skills",
+      "description": "Build with the Seltz API, compare Seltz with your current web search provider, and switch a project to Seltz.",
+      "author": {
+        "name": "Seltz"
+      },
+      "category": "development",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/seltz-api",
+        "./skills/seltz-eval",
+        "./skills/migrate-to-seltz"
+      ],
+      "homepage": "https://github.com/seltz-ai/cookbook"
+    }
+  ]
+}
