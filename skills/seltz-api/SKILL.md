@@ -87,11 +87,11 @@ Both SDKs read `SELTZ_API_KEY` when no key is passed.
 
 | The user wants | Endpoint | Scope | Price |
 | --- | --- | --- | --- |
-| Web results for the app's own model to reason over | Search, `POST /v1/search` | `web` | $3 per 1,000 (base), $5 (pro) |
+| Web results for the app's own model to reason over | Search, `POST /v1/search` | `web` | $1 per 1,000 (base), $3 (pro) |
 | People by name, title or employer, with structured profile fields | Search | `people` | same as Search |
 | Company profiles: industry, size, funding, executives | Search | `companies` | same as Search |
 | Recent news on a topic, once | Search | `news`, with `from_date` | same as Search |
-| An ongoing feed of new articles on topics | Monitor, `POST /v1/monitors` | `news` in each search request | $3 per 1,000 checks (base), $5 (pro) |
+| An ongoing feed of new articles on topics | Monitor, `POST /v1/monitors` | `news` in each search request | $1 per 1,000 checks (base), $3 (pro) |
 | One cited answer in a single call | Answer, `POST /v1/answer` | match the question | $6 per 1,000 (base), $7 (pro) |
 | Deep research across several rounds | Agent, `POST /v1/agent/runs` | none | $0.25 to $2.00 per run by `effort` |
 | The content of URLs the app already has | Fetch, `POST /v1/fetch` | none | $1 per 1,000 URLs |
